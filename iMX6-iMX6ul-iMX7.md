@@ -33,6 +33,7 @@ EXPORT environment_setup=$(find  tmp/work | awk '/core-image-minimal.*environmen
 
 #### Retrieve the target information
 <pre>
+git clone -b devel_ga https://github.com/compulab-yokneam/meta-compulab-imx8 ../sources/meta-compulab-imx8
 bitbake -c devshell ${TARGET}
 mkdir -p ${BUILDDIR}/../ooye/${TARGET}
 ${BUILDDIR}/../sources/meta-compulab-imx8/bb-tools/getenv > ${BUILDDIR}/../ooye/${TARGET}/.rc
