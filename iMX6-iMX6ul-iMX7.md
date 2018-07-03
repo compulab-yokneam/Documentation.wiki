@@ -2,14 +2,16 @@
 ### Generate an SDK from the Yocto Project build environment
 <pre>
 cd ${BUILDDIR}
-DISTRO=fsl-imx-fb MACHINE=cl-som-imx8 bitbake core-image-minimal -c populate_sdk
+DISTRO=fsl-imx-fb MACHINE=cl-som-imx7 bitbake core-image-minimal -c populate_sdk
+EXPORT environment_setup=$(find  tmp/work | awk '/core-image-minimal.*environment-setup/')
 </pre>
+
 ### Kernel/U-Boot Source Code
 #### Set a target
 |Kernel|U-Boot|
 |-|-|
 |`export TARGET=linux-imx`|`export TARGET=u-boot-imx`|
-|`export DEFCONFIG=cl-som-imx8_defconfig`|`export DEFCONFIG=cl-som-imx8_defconfig`|
+|`export DEFCONFIG=cl-som-imx7_defconfig`|`export DEFCONFIG=cl-som-imx7_defconfig`|
 
 #### Retrieve the target information
 <pre>
@@ -28,9 +30,9 @@ git -C src am ${PATCHES}/*.patch
 </pre>
 
 #### Building the target
-* For i.MX 8 builds on the host machine, set the environment with the following command before building.
+* Set the environment with the following command before building.
 <pre>
-source /opt/fsl-imx-fb/4.9.51-mx8-ga/environment-setup-aarch64-poky-linux
+source ${environment_setup}
 </pre>
 * Issue build for the target this way:
 <pre>
