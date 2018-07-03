@@ -8,19 +8,23 @@ EXPORT environment_setup=$(find  tmp/work | awk '/core-image-minimal.*environmen
 
 ### Kernel/U-Boot Source Code
 #### Set a target
+
 * cl-som-imx6
+
 |Kernel|U-Boot|
 |-|-|
 |`export TARGET=linux-compulab`|`export TARGET=u-boot-compulab`|
 |`export DEFCONFIG=cl_som_imx6_defconfig`|`export DEFCONFIG=cl_som_imx6_defconfig`|
 
 * cl-som-imx6ul
+
 |Kernel|U-Boot|
 |-|-|
 |`export TARGET=linux-compulab`|`export TARGET=u-boot-compulab`|
 |`export DEFCONFIG=cl_som_imx6_defconfig`|`export DEFCONFIG=cl_som_imx6_defconfig`|
 
 * cl-som-imx7
+
 |Kernel|U-Boot|
 |-|-|
 |`export TARGET=linux-compulab`|`export TARGET=u-boot-compulab`|
