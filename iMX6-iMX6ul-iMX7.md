@@ -2,16 +2,30 @@
 ### Generate an SDK from the Yocto Project build environment
 <pre>
 cd ${BUILDDIR}
-DISTRO=fsl-imx-fb MACHINE=cl-som-imx7 bitbake core-image-minimal -c populate_sdk
+DISTRO=fsl-imx-fb MACHINE=cl-som-imx6 bitbake core-image-minimal -c populate_sdk
 EXPORT environment_setup=$(find  tmp/work | awk '/core-image-minimal.*environment-setup/')
 </pre>
 
 ### Kernel/U-Boot Source Code
 #### Set a target
+* cl-som-imx6
 |Kernel|U-Boot|
 |-|-|
-|`export TARGET=linux-imx`|`export TARGET=u-boot-imx`|
-|`export DEFCONFIG=cl-som-imx7_defconfig`|`export DEFCONFIG=cl-som-imx7_defconfig`|
+|`export TARGET=linux-compulab`|`export TARGET=u-boot-compulab`|
+|`export DEFCONFIG=cl_som_imx6_defconfig`|`export DEFCONFIG=cl_som_imx6_defconfig`|
+
+* cl-som-imx6ul
+|Kernel|U-Boot|
+|-|-|
+|`export TARGET=linux-compulab`|`export TARGET=u-boot-compulab`|
+|`export DEFCONFIG=cl_som_imx6_defconfig`|`export DEFCONFIG=cl_som_imx6_defconfig`|
+
+* cl-som-imx7
+|Kernel|U-Boot|
+|-|-|
+|`export TARGET=linux-compulab`|`export TARGET=u-boot-compulab`|
+|`export DEFCONFIG=compulab_imx7_defconfig`|`export DEFCONFIG=cl_som_imx7_defconfig`|
+
 
 #### Retrieve the target information
 <pre>
