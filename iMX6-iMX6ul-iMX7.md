@@ -3,7 +3,7 @@
 <pre>
 cd ${BUILDDIR}
 DISTRO=fsl-imx-fb MACHINE=cl-som-imx6 bitbake core-image-minimal -c populate_sdk
-export environment_setup=$(find  tmp/work | awk '/core-image-minimal.*environment-setup/')
+source /opt/fsl-imx-fb/*/environment-setup-cortexa9hf-vfp-neon-pokylinux-gnueabi
 </pre>
 
 ### Kernel/U-Boot Source Code
@@ -49,10 +49,6 @@ git -C src am ${PATCHES}/*.patch
 </pre>
 
 #### Building the target
-* Set the environment with the following command before building.
-<pre>
-source ${environment_setup}
-</pre>
 * Issue build for the target this way:
 <pre>
 make -C src ${DEFCONFIG}
