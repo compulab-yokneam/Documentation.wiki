@@ -3,7 +3,7 @@
 <pre>
 cd ${BUILDDIR}
 DISTRO=fsl-imx-fb MACHINE=cl-som-imx6 bitbake core-image-minimal -c populate_sdk
-EXPORT environment_setup=$(find  tmp/work | awk '/core-image-minimal.*environment-setup/')
+export environment_setup=$(find  tmp/work | awk '/core-image-minimal.*environment-setup/')
 </pre>
 
 ### Kernel/U-Boot Source Code
