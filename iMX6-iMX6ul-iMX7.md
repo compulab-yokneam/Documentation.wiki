@@ -21,7 +21,7 @@ EXPORT environment_setup=$(find  tmp/work | awk '/core-image-minimal.*environmen
 |Kernel|U-Boot|
 |-|-|
 |`export TARGET=linux-compulab`|`export TARGET=u-boot-compulab`|
-|`export DEFCONFIG=cl_som_imx6_defconfig`|`export DEFCONFIG=cl_som_imx6_defconfig`|
+|`export DEFCONFIG=cl_som_imx6ul_defconfig`|`export DEFCONFIG=cl_som_imx6ul_defconfig`|
 
 * cl-som-imx7
 
