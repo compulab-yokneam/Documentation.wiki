@@ -1,4 +1,8 @@
 ## How to build U-Boot and Kernel in standalone environment
+### References
+* i.MX BSP Porting Guide (IMXXBSPPG) - Contains the information on:
+* * How to build and load Kernel in standalone environment
+* * How to build U-Boot in standalone environment
 ### Generate an SDK from the Yocto Project build environment
 <pre>
 cd ${BUILDDIR}
