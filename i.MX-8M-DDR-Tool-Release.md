@@ -1,0 +1,1 @@
+[i.MX 8M DDR Tool Release](https://community.nxp.com/docs/DOC-340179)
