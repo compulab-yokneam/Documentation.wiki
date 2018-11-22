@@ -1,1 +1,0 @@
-[How to install apt-get to the Yocto Project image](https://imxdev.gitlab.io/tutorial/How_to_apt-get_to_the_Yocto_Project_image/)
