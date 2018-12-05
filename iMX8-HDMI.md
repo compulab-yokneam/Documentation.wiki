@@ -43,4 +43,8 @@ video=<conn>:<xres>x<yres>[M][R][-<bpp>][@<refresh>][i][m][eDd]
 * e: output forced to on
 * d: output forced to off
 * D: digital output forced to on (e.g. DVI-I connector)
+Here is a example `video` mode parameter to force HDMI-A-1 to 720x576 interlaced mod at 50 Hz:
+<pre>
+video=HDMI-A-1:720x576@50i
+</pre>
 
