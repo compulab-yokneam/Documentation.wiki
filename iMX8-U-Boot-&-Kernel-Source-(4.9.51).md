@@ -7,13 +7,13 @@ export BSP=$(pwd)/meta-compulab-imx8
 </pre>
 
 ## Prepare Environment
-* Kernel
+* To get `Kernel` source set these variables:
 <pre>
 export ORIGIN=https://source.codeaurora.org/external/imx/linux-imx.git
 export HEAD=6df74740bec41bc2e17fc76c20f741401985c808
 export PATCHES=${BSP}/recipes-kernel/linux/compulab/cl-som-imx8
 </pre>
-* U-Boot
+* To get `U-Boot` source set these variables:
 <pre>
 export ORIGIN=https://source.codeaurora.org/external/imx/uboot-imx.git
 export HEAD=25375229c5b40312604c4e21203b9a99ad8b52a6
