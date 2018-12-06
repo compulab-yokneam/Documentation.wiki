@@ -1,18 +1,18 @@
-# How to get CompuLab Kernel, U-Boot source w/out Yocto
-### Download CompuLab BSP
+# How to get CompuLab Kernel, U-Boot source
+
+## Download CompuLab BSP
 <pre>
 git clone -b devel https://github.com/compulab-yokneam/meta-compulab-bsp.git
 export BSP=$(pwd)/meta-compulab-bsp
 </pre>
 
-### Prepare Environment
+## Prepare Environment
 * Kernel
 <pre>
 export ORIGIN=https://source.codeaurora.org/external/imx/linux-imx.git
 export HEAD=5e23f9d6114784d77fd4ed5848953356c3575532
 export PATCHES=${BSP}/meta-bsp/recipes-kernel/linux/compulab/imx8mq
 </pre>
-
 * U-Boot
 <pre>
 export ORIGIN=https://source.codeaurora.org/external/imx/uboot-imx.git
