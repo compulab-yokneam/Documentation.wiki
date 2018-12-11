@@ -49,3 +49,26 @@ Here is an example `video` mode parameter to force `HDMI-A-1` to `720x576 interl
 video=HDMI-A-1:720x576@50i
 </pre>
 
+## Custom Panels
+* ADA 1024x60@50
+<pre>
+Section "Monitor"
+	Identifier "Configured ADA Monitor"
+	ModelName "ADA Monitor"
+	VendorName "ADA"
+	# Monitor Manufactured week 1 of 2007
+	# EDID version 1.3
+	# Digital Display
+	DisplaySize 150 100
+	Gamma 1.00
+	Option "DPMS" "false"
+	Modeline 	"Mode 0" 50.00 1024 1064 1112 1152 600 613 616 645 -hsync -vsync 
+EndSection
+</pre>
+* Video parameter for the 4.9.51 kernel is:
+<pre>
+video=disp.screen0_output_mode=EDID:0 video=HDMI-A-1:1280x720@60
+</pre>
+:warning: This is the only option that makes this this panel work on imx8mq CompuLab environment.
+
+The EDID defined resolution does not work yet.
