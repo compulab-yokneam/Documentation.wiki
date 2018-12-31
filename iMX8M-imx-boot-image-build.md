@@ -85,7 +85,7 @@ cp -v $(find uboot-imx | awk '/u-boot-spl.bin$|u-boot.bin$|u-boot-nodtb.bin$|cl-
 </pre>
 
 ## Compiling the **flash.bin** imx-boot image:
-* First unset these variables:
+* First! Unset these variables:
 <pre>
 unset ARCH CROSS_COMPILE
 </pre>
