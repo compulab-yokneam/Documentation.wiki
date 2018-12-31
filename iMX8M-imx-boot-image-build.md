@@ -29,10 +29,11 @@ export SRC_ROOT=$(pwd)
 <pre>
 git clone -b devel https://github.com/compulab-yokneam/meta-compulab-bsp.git
 export BSP=$(pwd)/meta-compulab-bsp
+export PATCHES=${BSP}/meta-bsp/recipes-bsp/u-boot/compulab/imx8mq
 </pre>
 
 ## Mkimage Setup
-* Download ithe mkimage from:
+* Download the mkimage from:
 <pre>
 git clone https://source.codeaurora.org/external/imx/imx-mkimage.git
 git -C imx-mkimage checkout rel_imx_4.9.51_8mq_ga
@@ -59,17 +60,10 @@ cp -v $(find firmware* | awk '/train|hdmi_imx8/' ORS=" ") ${SRC_ROOT}/imx-mkimag
 </pre>
 
 ## U-Boot
-* To get `U-Boot` source set these variables:
+* Download the U-Boot source and apply the CompuLab BSP patches:
 <pre>
-export ORIGIN=https://source.codeaurora.org/external/imx/uboot-imx.git
-export HEAD=rel_imx_4.9.88_2.0.0_ga
-export PATCHES=${BSP}/meta-bsp/recipes-bsp/u-boot/compulab/imx8mq
-</pre>
-
-* Apply Patches
-<pre>
-git clone ${ORIGIN}
-git -C uboot-imx checkout -b development ${HEAD}
+git clone https://source.codeaurora.org/external/imx/uboot-imx.git
+git -C uboot-imx checkout rel_imx_4.9.88_2.0.0_ga
 git -C uboot-imx am ${PATCHES}/*.patch
 </pre>
 
@@ -92,7 +86,7 @@ unset ARCH CROSS_COMPILE
 * Issue build this way:
 <pre>
 cd ${SRC_ROOT}/imx-mkimage/iMX8M
-sed -i "s/\(^dtbs = \).*/\1${MACHINE}.dtb/" soc.mak
+sed -i "s/\(^dtbs = \).*/\1${MACHINE}.dtb/;s/\(mkimage\)_uboot/\1/" soc.mak
 make -f soc.mak clean
 make -f soc.mak flash_evk
 </pre>
