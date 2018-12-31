@@ -13,7 +13,11 @@ export MACHINE=cl-som-imx8
 ## Prerequisites
 It is up to the developer to setup arm64 build environment:
 * Download a tool chain from [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/aarch64-linux-gnu/)
-
+* Set environment variables:
+<pre>
+export ARCH=arm64
+export CROSS_COMPILE=/usr/bin/aarch64-linux-gnu-
+</pre>
 * Create a folder to organize the files:
 <pre>
 mkdir imx8
@@ -71,8 +75,6 @@ git -C uboot-imx am ${PATCHES}/*.patch
 
 * Compile the U-Boot
 <pre>
-export ARCH=arm64
-export CROSS_COMPILE=/usr/bin/aarch64-linux-gnu-
 make -C uboot-imx ${MACHINE}_defconfig
 make -C uboot-imx
 </pre>
@@ -83,6 +85,11 @@ cp -v $(find uboot-imx | awk '/u-boot-spl.bin$|u-boot.bin$|u-boot-nodtb.bin$|cl-
 </pre>
 
 ## Compiling the **flash.bin** imx-boot image:
+* First unset these variables:
+<pre>
+unset ARCH CROSS_COMPILE
+</pre>
+* Issue build this way:
 <pre>
 cd ${SRC_ROOT}/imx-mkimage/iMX8M
 sed -i "s/\(^dtbs = \).*/\1${MACHINE}.dtb/" imx-mkimage/iMX8M/soc.mak
