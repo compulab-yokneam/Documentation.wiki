@@ -1,5 +1,15 @@
 # iMX8M imx-boot image build
 
+Supported machines:
+
+* `cl-som-imx8`
+* `ucm-imx8`
+
+Define a `MACHINE` environment variable with respect to a required macine:
+<pre>
+export MACHINE=cl-som-imx8
+</pre>
+
 ## Prerequisites
 It is up to the developer to setup arm64 build environment:
 * Download a toolchaind from [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/aarch64-linux-gnu/)
@@ -63,7 +73,7 @@ git -C uboot-imx am ${PATCHES}/*.patch
 <pre>
 export ARCH=arm64
 export CROSS_COMPILE=/usr/bin/aarch64-linux-gnu-
-make -C uboot-imx cl-som-imx8_defconfig
+make -C uboot-imx ${MACHINE}_defconfig
 make -C uboot-imx
 </pre>
 
@@ -75,6 +85,7 @@ cp -v $(find uboot-imx | awk '/u-boot-spl.bin$|u-boot.bin$|u-boot-nodtb.bin$|cl-
 ## Compiling the **flash.bin** imx-boot image:
 <pre>
 cd ${SRC_ROOT}/imx-mkimage/iMX8M
+sed -i "s/\(^dtbs = \).*/\1${MACHINE}.dtb/" imx-mkimage/iMX8M/soc.mak
 make -f soc.mak clean
 make -f soc.mak flash_evk
 </pre>
