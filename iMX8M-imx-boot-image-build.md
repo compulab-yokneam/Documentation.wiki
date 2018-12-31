@@ -92,6 +92,4 @@ make -f soc.mak flash_evk
 </pre>
 
 ## Flashing
-<pre>
-dd if=flash.bin of=/dev/`sdX` bs=1K seek=33 status=progress
-</pre>
+`dd if=flash.bin of=/dev/<your device> bs=1K seek=33 status=progress`
