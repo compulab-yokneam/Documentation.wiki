@@ -92,7 +92,7 @@ unset ARCH CROSS_COMPILE
 * Issue build this way:
 <pre>
 cd ${SRC_ROOT}/imx-mkimage/iMX8M
-sed -i "s/\(^dtbs = \).*/\1${MACHINE}.dtb/" imx-mkimage/iMX8M/soc.mak
+sed -i "s/\(^dtbs = \).*/\1${MACHINE}.dtb/" soc.mak
 make -f soc.mak clean
 make -f soc.mak flash_evk
 </pre>
