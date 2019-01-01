@@ -86,9 +86,9 @@ unset ARCH CROSS_COMPILE
 * Issue build this way:
 <pre>
 cd ${SRC_ROOT}/imx-mkimage/iMX8M
-sed -i "s/\(^dtbs = \).*/\1${MACHINE}.dtb/;s/\(mkimage\)_uboot/\1/" soc.mak
-make -f soc.mak clean
-make -f soc.mak flash_evk
+sed "s/\(^dtbs = \).*/\1${MACHINE}.dtb/;s/\(mkimage\)_uboot/\1/" soc.mak > Makefile
+make clean
+make flash_evk
 </pre>
 
 ## Flashing
