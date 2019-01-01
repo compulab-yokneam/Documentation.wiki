@@ -11,7 +11,7 @@ export MACHINE=cl-som-imx8
 </pre>
 
 ## Prerequisites
-It is up to the developer to setup arm64 build environment:
+It is up to developer to setup arm64 build environment:
 * Download a tool chain from [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/aarch64-linux-gnu/)
 * Set environment variables:
 <pre>
