@@ -53,8 +53,8 @@ cp -v imx-atf/build/imx8mm/release/bl31.bin ${SRC_ROOT}/imx-mkimage/iMX8M/
 ## Firmware iMX setup
 Download the firmware-imx file from:
 <pre>
-wget http://www.freescale.com/lgfiles/NMG/MAD/YOCTO/firmware-imx-7.5.bin
-bash firmware-imx-7.5.bin --auto-accept
+wget http://www.freescale.com/lgfiles/NMG/MAD/YOCTO/firmware-imx-7.8.bin
+bash firmware-imx-7.8.bin --auto-accept
 cp -v $(find firmware* | awk '/train|hdmi_imx8|dp_imx8/' ORS=" ") ${SRC_ROOT}/imx-mkimage/iMX8M/
 </pre>
 
