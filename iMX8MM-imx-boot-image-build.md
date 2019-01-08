@@ -47,7 +47,7 @@ git -C imx-atf checkout rel_imx_4.9.123_2.3.0_8mm_ga
 * Make bl31.bin
 <pre>
 make -C imx-atf PLAT=imx8mm bl31
-cp -v imx-atf/build/imx8mq/release/bl31.bin ${SRC_ROOT}/imx-mkimage/iMX8M/
+cp -v imx-atf/build/imx8mm/release/bl31.bin ${SRC_ROOT}/imx-mkimage/iMX8M/
 </pre>
 
 ## Firmware iMX setup
