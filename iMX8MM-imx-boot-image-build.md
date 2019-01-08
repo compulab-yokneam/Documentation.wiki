@@ -2,11 +2,11 @@
 
 Supported machines:
 
-* `ucm-imx8mm`
+* `ucm-imx8m-mini`
 
-Define a `MACHINE` environment variable with respect to a required macine:
+Define a `MACHINE` environment variable with respect to a required machine:
 <pre>
-export MACHINE=ucm-imx8mm
+export MACHINE=ucm-imx8m-mini
 </pre>
 
 ## Prerequisites
@@ -19,8 +19,8 @@ export CROSS_COMPILE=/usr/bin/aarch64-linux-gnu-
 </pre>
 * Create a folder to organize the files:
 <pre>
-mkdir imx8
-cd imx8
+mkdir imx8mm
+cd imx8mm
 export SRC_ROOT=$(pwd)
 </pre>
 
