@@ -28,7 +28,7 @@ export SRC_ROOT=$(pwd)
 <pre>
 git clone -b devel-rev1.1 https://github.com/compulab-yokneam/meta-compulab-bsp.git
 export BSP=$(pwd)/meta-compulab-bsp
-export PATCHES=${BSP}/meta-bsp/recipes-bsp/u-boot/compulab/imx8mq
+export PATCHES=${BSP}/meta-bsp-imx8mm/recipes-bsp/u-boot/compulab/imx8mm
 </pre>
 
 ## Mkimage Setup
