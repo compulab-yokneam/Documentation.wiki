@@ -3,7 +3,7 @@
 ## Download CompuLab BSP
 <pre>
 git clone -b devel-imx8mm https://github.com/compulab-yokneam/meta-compulab-bsp.git
-export BSP=$(pwd)/meta-bsp-imx8mm/
+export BSP=$(pwd)/meta-compulab-bsp
 </pre>
 
 ## Prepare Environment
