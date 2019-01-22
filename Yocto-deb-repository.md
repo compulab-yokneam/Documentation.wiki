@@ -1,0 +1,23 @@
+# Build Machine (Repository Server)
+## conf/local.conf changes
+<pre>
+PACKAGE_CLASSES = "package_rpm package_deb"
+EXTRA_IMAGE_FEATURES += " package-management "
+ACKAGE_FEED_URIS = "http://10.50.11.180:5678"
+</pre>
+## bitbake command to issue
+<pre>
+bitbake package-index
+</pre>
+## Start http server
+<pre>
+cd tmp/deploy/deb
+python -m SimpleHTTPServer 5678
+</pre>
+# Client Machine
+## /etc/apt/sources.list.d/yocto.list
+<pre>
+deb [trusted=yes] http://10.50.11.180:5678/aarch64 /
+deb [trusted=yes] http://10.50.11.180:5678/aarch64-mx8mq /
+deb [trusted=yes] http://10.50.11.180:5678/cl_som_imx8 /
+</pre>
