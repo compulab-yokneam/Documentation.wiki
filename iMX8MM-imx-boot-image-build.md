@@ -35,14 +35,14 @@ export PATCHES=${BSP}/meta-bsp-imx8mm/recipes-bsp/u-boot/compulab/imx8mm
 * Download the mkimage from:
 <pre>
 git clone https://source.codeaurora.org/external/imx/imx-mkimage.git
-git -C imx-mkimage checkout rel_imx_4.9.123_2.3.0_8mm_ga
+git -C imx-mkimage checkout rel_imx_4.14.78_1.0.0_ga
 </pre>
 
 ## Arm Trusted Firmware Setup
 Download the ATF from:
 <pre>
 git clone https://source.codeaurora.org/external/imx/imx-atf.git
-git -C imx-atf checkout rel_imx_4.9.123_2.3.0_8mm_ga
+git -C imx-atf checkout rel_imx_4.14.78_1.0.0_ga
 </pre>
 * Make bl31.bin
 <pre>
@@ -53,7 +53,7 @@ cp -v imx-atf/build/imx8mm/release/bl31.bin ${SRC_ROOT}/imx-mkimage/iMX8M/
 ## Firmware iMX setup
 Download the firmware-imx file from:
 <pre>
-wget http://www.freescale.com/lgfiles/NMG/MAD/YOCTO/firmware-imx-7.8.bin
+wget http://www.freescale.com/lgfiles/NMG/MAD/YOCTO/firmware-imx-8.0.bin
 bash firmware-imx-7.8.bin --auto-accept
 cp -v $(find firmware* | awk '/train|hdmi_imx8|dp_imx8/' ORS=" ") ${SRC_ROOT}/imx-mkimage/iMX8M/
 </pre>
@@ -62,7 +62,7 @@ cp -v $(find firmware* | awk '/train|hdmi_imx8|dp_imx8/' ORS=" ") ${SRC_ROOT}/im
 * Download the U-Boot source and apply the CompuLab BSP patches:
 <pre>
 git clone https://source.codeaurora.org/external/imx/uboot-imx.git
-git -C uboot-imx checkout rel_imx_4.9.123_2.3.0_8mm_ga
+git -C uboot-imx checkout rel_imx_4.14.78_1.0.0_ga
 git -C uboot-imx am ${PATCHES}/*.patch
 </pre>
 
