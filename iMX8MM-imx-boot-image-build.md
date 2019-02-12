@@ -26,7 +26,7 @@ export SRC_ROOT=$(pwd)
 
 * Download CompuLab BSP
 <pre>
-git clone -b devel-imx8mm https://github.com/compulab-yokneam/meta-compulab-bsp.git
+git clone -b devel-imx8mm-4.14.78 https://github.com/compulab-yokneam/meta-compulab-bsp.git
 export BSP=$(pwd)/meta-compulab-bsp
 export PATCHES=${BSP}/meta-bsp-imx8mm/recipes-bsp/u-boot/compulab/imx8mm
 </pre>
