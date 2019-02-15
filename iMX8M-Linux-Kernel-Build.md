@@ -3,7 +3,6 @@
 Supported machines:
 
 * `cl-som-imx8`
-* `ucm-imx8`
 
 Define a `MACHINE` environment variable with respect to a required macine:
 <pre>
@@ -25,9 +24,15 @@ cd imx8
 export SRC_ROOT=$(pwd)
 </pre>
 
-* Download CompuLab BSP
+* Download CompuLab BSP with respect to the board revision.
+
+|revision#|branch
+|---|---|
+|`1.0`|`BRANCH=devel`
+|`1.1`|`BRANCH=devel-rev1.1`
+
 <pre>
-git clone -b devel-rev1.1 https://github.com/compulab-yokneam/meta-compulab-bsp.git
+git clone -b ${BRANCH} https://github.com/compulab-yokneam/meta-compulab-bsp.git
 export BSP=$(pwd)/meta-compulab-bsp
 export PATCHES=${BSP}/meta-bsp/recipes-kernel/linux/compulab/imx8mq
 </pre>
