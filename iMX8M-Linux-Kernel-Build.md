@@ -3,6 +3,7 @@
 Supported machines:
 
 * `cl-som-imx8`
+* `ucm-imx8`
 
 Define a `MACHINE` environment variable with respect to a required macine:
 <pre>
