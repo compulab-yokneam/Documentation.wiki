@@ -25,9 +25,15 @@ cd imx8
 export SRC_ROOT=$(pwd)
 </pre>
 
-* Download CompuLab BSP
+* Download CompuLab BSP with respect to the board revision.
+
+|revision#|branch
+|---|---|
+|`1.0`|`BRANCH=devel`
+|`1.1`|`BRANCH=devel-rev1.1`
+
 <pre>
-git clone -b devel-rev1.1 https://github.com/compulab-yokneam/meta-compulab-bsp.git
+git clone -b ${BRANCH} https://github.com/compulab-yokneam/meta-compulab-bsp.git
 export BSP=$(pwd)/meta-compulab-bsp
 export PATCHES=${BSP}/meta-bsp/recipes-bsp/u-boot/compulab/imx8mq
 </pre>
