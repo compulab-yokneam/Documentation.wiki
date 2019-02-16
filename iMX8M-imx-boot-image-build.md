@@ -81,7 +81,7 @@ make -C uboot-imx
 
 * Copy files to the mkimage directory:
 <pre>
-cp -v $(find uboot-imx | awk '/u-boot-spl.bin$|u-boot.bin$|u-boot-nodtb.bin$|\.dtb$|mkimage$/' ORS=" ") ${SRC_ROOT}/imx-mkimage/iMX8M/
+cp -v $(find uboot-imx | awk '/u-boot-spl.bin$|u-boot.bin$|u-boot-nodtb.bin$|imx8\.dtb$|mkimage$/' ORS=" ") ${SRC_ROOT}/imx-mkimage/iMX8M/
 </pre>
 
 ## Compiling the **flash.bin** imx-boot image:
@@ -94,7 +94,7 @@ unset ARCH CROSS_COMPILE
 cd ${SRC_ROOT}/imx-mkimage/iMX8M
 sed "s/\(^dtbs = \).*/\1${MACHINE}.dtb/;s/\(mkimage\)_uboot/\1/" soc.mak > Makefile
 make clean
-make flash_evk
+make flash_evk SOC=iMX8M
 </pre>
 
 ## Flashing
