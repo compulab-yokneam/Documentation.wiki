@@ -1,4 +1,4 @@
-# [[Home |https://github.com/compulab-yokneam/Documentation]]
+# [[Home |https://github.com/compulab-yokneam/Documentation/wiki]]
 
 # imx8mq
 * [[Kernel|iMX8M-Linux-Kernel-Build]]
