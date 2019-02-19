@@ -12,7 +12,7 @@ export MACHINE=cl-som-imx8
 
 ## Prerequisites
 It is up to developer to setup arm64 build environment:
-* Download a tool chain from [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/aarch64-linux-gnu/)
+* Download a tool chain from [Linaro](https://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/)
 * Set environment variables:
 <pre>
 export ARCH=arm64
