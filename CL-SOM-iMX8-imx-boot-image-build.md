@@ -1,4 +1,4 @@
-# iMX8M imx-boot image build
+# CL-SOM-iMX8 imx-boot image build
 
 Supported machines:
 
