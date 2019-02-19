@@ -1,4 +1,4 @@
-# iMX8MM imx-boot image build
+# UCM-iMX8M-Mini imx-boot image build
 
 Supported machines:
 
