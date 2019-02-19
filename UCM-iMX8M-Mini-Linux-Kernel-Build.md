@@ -4,7 +4,7 @@ Supported machines:
 
 * `ucm-imx8m-mini`
 
-Define a MACHINE environment variable with respect to a required machine:
+Define a `MACHINE` environment variable with respect to a required machine:
 <pre>
 export MACHINE=ucm-imx8m-mini
 </pre>
