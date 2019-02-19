@@ -1,4 +1,4 @@
-# iMX8M Linux Kernel Build
+# CL-SOM-iMX8 Linux Kernel Build
 
 Supported machines:
 
