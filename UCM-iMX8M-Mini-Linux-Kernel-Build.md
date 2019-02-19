@@ -19,11 +19,9 @@ export CROSS_COMPILE=/usr/bin/aarch64-linux-gnu-
 </pre>
 * Create a folder to organize the files:
 <pre>
-mkdir imx8
-cd imx8
-export SRC_ROOT=$(pwd)
+mkdir imx8mm
+cd imx8mm
 </pre>
-
 * Download CompuLab BSP
 <pre>
 git clone -b devel-imx8mm-4.14.78 https://github.com/compulab-yokneam/meta-compulab-bsp.git
