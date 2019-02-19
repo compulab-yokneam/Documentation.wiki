@@ -1,4 +1,4 @@
-# iMX8MM Linux Kernel Build
+# UCM-iMX8M-Mini Linux Kernel Build
 
 Supported machines:
 
