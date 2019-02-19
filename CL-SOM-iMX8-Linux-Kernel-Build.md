@@ -22,7 +22,6 @@ export CROSS_COMPILE=/usr/bin/aarch64-linux-gnu-
 <pre>
 mkdir imx8
 cd imx8
-export SRC_ROOT=$(pwd)
 </pre>
 
 * Download CompuLab BSP with respect to the board revision.
