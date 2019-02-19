@@ -15,7 +15,7 @@ It is up to developer to setup arm64 build environment:
 * Set environment variables:
 <pre>
 export ARCH=arm64
-export CROSS_COMPILE=/path/to/gcc-linaro-7.3.1-2018.05-i686_aarch64-linux-gnu/bin/aarch64-linux-gnu-
+export CROSS_COMPILE=/usr/bin/aarch64-linux-gnu-
 </pre>
 * Create a folder to organize the files:
 <pre>
