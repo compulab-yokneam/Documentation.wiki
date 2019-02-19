@@ -1,9 +1,9 @@
 # [[Home |https://github.com/compulab-yokneam/Documentation/wiki]]
 
-# imx8mq
-* [[Kernel|iMX8M-Linux-Kernel-Build]]
-* [[imx-boot|iMX8M-imx-boot-image-build]]
+# cl-som-imx8
+* [[Kernel|CL-SOM-iMX8-Linux-Kernel-Build]]
+* [[imx-boot|CL-SOM-iMX8-imx-boot-image-build]]
 
-# imx8mm
-* [[Kernel|iMX8MM-Linux-Kernel-Build]]
-* [[imx-boot|iMX8MM-imx-boot-image-build]]
+# ucm-imx8m-mini
+* [[Kernel|UCM-iMX8M-Mini-Linux-Kernel-Build]]
+* [[imx-boot|UCM-iMX8M-Mini-imx-boot-image-build]]
