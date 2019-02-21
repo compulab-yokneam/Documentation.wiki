@@ -32,7 +32,7 @@ export PATCHES=${BSP}/meta-bsp-imx8mm/recipes-kernel/linux/compulab/imx8mm
 # CompuLab Linux Kernel setup
 <pre>
 git clone https://source.codeaurora.org/external/imx/linux-imx.git
-git -C linux-imx checkout rel_imx_4.14.78_1.0.0_ga
+git -C linux-imx checkout -b linux-compulab rel_imx_4.14.78_1.0.0_ga
 git -C linux-imx am ${PATCHES}/*.patch
 </pre>
 
