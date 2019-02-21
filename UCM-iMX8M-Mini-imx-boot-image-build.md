@@ -62,7 +62,7 @@ cp -v $(find firmware* | awk '/train|hdmi_imx8|dp_imx8/' ORS=" ") ${SRC_ROOT}/im
 * Download the U-Boot source and apply the CompuLab BSP patches:
 <pre>
 git clone https://source.codeaurora.org/external/imx/uboot-imx.git
-git -C uboot-imx checkout rel_imx_4.14.78_1.0.0_ga
+git -C uboot-imx checkout -b uboot-compulab rel_imx_4.14.78_1.0.0_ga
 git -C uboot-imx am ${PATCHES}/*.patch
 </pre>
 
