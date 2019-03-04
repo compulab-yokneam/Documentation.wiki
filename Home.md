@@ -19,6 +19,8 @@ The purpose of these Wiki pages is to show how to get kernel and imx-boot binari
 |`1.0`|[[yocto-rocko 4.9.88 SOM rev1.0 \|https://github.com/compulab-yokneam/meta-compulab-bsp/tree/devel]]
 |`1.1`|[[yocto-rocko 4.9.88 SOM rev1.1 \|https://github.com/compulab-yokneam/meta-compulab-bsp/tree/devel-rev1.1]]
 
+:warning: SOM rev1.1: All jumpers on the SB-iMX8 P20 header must be removed
+
 # ucm-imx8m-mini
 * [[Kernel|UCM-iMX8M-Mini-Linux-Kernel-Build]]
 * [[imx-boot|UCM-iMX8M-Mini-imx-boot-image-build]]
