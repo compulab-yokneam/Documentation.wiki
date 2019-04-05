@@ -1,11 +1,15 @@
 # How to get CompuLab Kernel, U-Boot source
 
 ## Download CompuLab BSP
+|revision#|branch
+|---|---|
+|`1.0`|`BRANCH=devel_ga`
+|`1.1`|`BRANCH=devel_ga-rev1.1`
+
 <pre>
-git clone -b devel_ga https://github.com/compulab-yokneam/meta-compulab-imx8
+git clone -b ${BRANCH} https://github.com/compulab-yokneam/meta-compulab-imx8.git
 export BSP=$(pwd)/meta-compulab-imx8
 </pre>
-
 ## Prepare Environment
 * To get `Kernel` source set these variables:
 <pre>
