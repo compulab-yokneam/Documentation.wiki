@@ -13,12 +13,10 @@ The purpose of these Wiki pages is to show how to get kernel and imx-boot binari
 * [[imx-boot|CL-SOM-iMX8-imx-boot-image-build]]
 * Supported BSP
 
-|SOM revision#|BSP
-|---|---|
-|`1.0`|[[yocto-morty 4.9.51 SOM rev1.0 \|https://github.com/compulab-yokneam/meta-compulab-imx8/tree/devel_ga]]
-|`1.0`|[[yocto-rocko 4.9.88 SOM rev1.0 \|https://github.com/compulab-yokneam/meta-compulab-bsp/tree/devel]]
-|`1.1`|[[yocto-rocko 4.9.88 SOM rev1.1 \|https://github.com/compulab-yokneam/meta-compulab-bsp/tree/devel-rev1.1]]
-|`1.1`|[[yocto-sumo 4.14.78 SOM rev1.1 \|https://github.com/compulab-yokneam/meta-compulab-bsp/tree/devel-imx8mq-4.14.78]]
+|SOM revision#|Kernel 4.9.51|Kernel 4.9.88|Kernel 4.14.78|
+|---|---|---|---|
+|`1.0`|[[yocto-morty\|https://github.com/compulab-yokneam/meta-compulab-imx8/tree/devel_ga]]|[[yocto-rocko\|https://github.com/compulab-yokneam/meta-compulab-bsp/tree/devel]]
+|`1.1`|[[yocto-morty\|https://github.com/compulab-yokneam/meta-compulab-imx8/tree/devel_ga-rev1.1]]|[[yocto-rocko\|https://github.com/compulab-yokneam/meta-compulab-bsp/tree/devel-rev1.1]]|[[yocto-sumo\|https://github.com/compulab-yokneam/meta-compulab-bsp/tree/devel-imx8mq-4.14.78]]
 
 :warning: SOM rev1.1: All jumpers on the SB-iMX8 P20 header must be removed
 
