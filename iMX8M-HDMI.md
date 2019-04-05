@@ -2,6 +2,7 @@
 This manual shows how to get HDMI parameters using the CompuLab Yocto Linux:
 ## Discovered
 * Video Mode Limitation
+
 `imx8` is able to set a video mode described in the `edid_cea_modes` array:
 <pre>
 static struct drm_display_mode edid_cea_modes[] = {
