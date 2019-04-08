@@ -20,7 +20,7 @@ The purpose of these Wiki pages is to show how to get kernel and imx-boot binari
 
 * Changes
 
-|Cahnges/SOM revision#|1.0|1.1|
+|Changes/SOM revision#|1.0|1.1|
 |---|---|---|
 |Reset|Implemented as a board specific function:[[P1\|https://github.com/compulab-yokneam/meta-compulab-bsp/blob/devel/meta-bsp/recipes-kernel/linux/compulab/imx8mq/0035-cl-som-imx8-dts-Define-GPIO3_IO15-for-reset.patch]],[[P2\|https://github.com/compulab-yokneam/meta-compulab-bsp/blob/devel/meta-bsp/recipes-kernel/linux/compulab/imx8mq/0036-cl-som-imx8-Define-the-platform-reset-function.patch]],[[P3\|https://github.com/compulab-yokneam/meta-compulab-bsp/blob/devel/meta-bsp/recipes-bsp/u-boot/compulab/imx8mq/0008-cl-som-imx8-Define-the-platform-reset-function.patch]]|WDOG1 resets the board:[[P1\|https://github.com/compulab-yokneam/meta-compulab-bsp/blob/devel-rev1.1/meta-bsp/recipes-kernel/linux/compulab/imx8mq/0090-compulab-imx8mq-Make-wdog1-work-for-rev1.1.patch]],[[P2\|https://github.com/compulab-yokneam/meta-compulab-bsp/blob/devel-rev1.1/meta-bsp/recipes-bsp/u-boot/compulab/imx8mq/0028-cl-som-imx8-dts-Enable-wdog1-for-reset.patch]]|
 |WiFi/BT|Broadcom|Intel i8265|
