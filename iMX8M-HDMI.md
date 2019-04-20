@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Limitation](#discovered)
+2. [Rotation](#imx8-console-rotation)
+3. [Boot Parameters](#boot-parameters-for-a-custom-hdmi-resolution)
+
 # HDMI
 This manual shows how to get HDMI parameters using the CompuLab Yocto Linux:
 ## Discovered
