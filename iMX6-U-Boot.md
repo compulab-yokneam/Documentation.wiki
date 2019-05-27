@@ -1,8 +1,22 @@
 # How to build iMX6 U-Boot
 
+## Prerequisites
+It is up to developer to setup arm build environment:
+* Download a tool chain from [Linaro](https://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/arm-linux-gnueabihf/)
+* Set environment variables:
+<pre>
+export ARCH=arm
+export CROSS_COMPILE=/usr/bin/arm-linux-gnueabihf-
+</pre>
+
+* Create a folder to organize the files:
+<pre>
+mkdir ~/imx6
+cd ~/imx6
+</pre>
+
 * Download the original CompuLab U-Boot & Yocto meta-layer
 <pre>
-mkdir ~/development
 git clone -b v2015.07-cm-fx6-3 https://github.com/utilite-computer/u-boot.git
 git clone https://github.com/compulab-yokneam/meta-compulab
 </pre>
