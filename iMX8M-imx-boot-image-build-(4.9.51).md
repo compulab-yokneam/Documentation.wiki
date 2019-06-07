@@ -74,7 +74,9 @@ git -C uboot-imx am ${PATCHES}/*.patch
 
 * Compile the U-Boot
 
-|RAM#|CFG Option
+* * For U-Boot w/out memory detection define this `CFG_OPT` variable:
+
+|RAM Size|CFG Option
 |---|---|
 |`1G`|`CFG_OPT="CONFIG_RAM_1G=y CONFIG_RAM_2G=n"`
 |`2G`|`CFG_OPT="CONFIG_RAM_1G=n CONFIG_RAM_2G=y"`
