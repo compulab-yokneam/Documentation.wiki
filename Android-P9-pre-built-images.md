@@ -20,7 +20,7 @@ xz -dc /path/to/android.p9.8G.img.xz | sudo dd of=/dev/sdX bs=1M status=progress
 </pre>
 
 ## Boot from the SD-card ##
-* ucm-imx8m-mini`
+* `ucm-imx8m-mini`
 1. Insert the prepared SD card into micro-SD socket P23
 2. Power on the board
 3. Press and hold SW6 (RESET) and SW7 (ALT_BOOT) buttons
