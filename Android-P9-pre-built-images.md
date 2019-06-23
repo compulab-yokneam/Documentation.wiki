@@ -1,7 +1,7 @@
 # Android P9 pre-built images #
 
 ## Pre-built image  ##
-* [`ucm-imx8m-mini`](https://drive.google.com/drive/folders/1KZTYyjUsCO0yiH4JMUylS3OS1AZhTpGX)
+* [`ucm-imx8m-mini`](https://drive.google.com/open?id=16iTaaoymnmsnhpoosu8PLQ6LB3XogTt9)
 
 ## Create Android P9 SD-Card ##
 From now we assume the device name of the SD card on your Linux PC is `/dev/sdX`.
