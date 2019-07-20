@@ -6,4 +6,4 @@
 
 # ucm-imx8m-mini
 * [[Kernel|UCM-iMX8M-Mini-Linux-Kernel-Build]]
-* [[imx-boot|UCM-iMX8M-Mini-imx-boot-image-build]]
+* [[imx-boot|UCM-iMX8M-Mini-imx-boot-image-build-(ga2)]]
