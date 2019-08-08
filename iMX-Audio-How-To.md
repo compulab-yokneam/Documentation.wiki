@@ -30,4 +30,6 @@ systemctl --global stop pulseaudio
 systemctl --global stop pulseaudio.socket
 amixer -c 3 cset numid=13 1
 alsactl store compulabimx8mq
+systemctl --global start pulseaudio.socket
+systemctl --global start pulseaudio
 </pre>
