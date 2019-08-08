@@ -24,7 +24,7 @@ card 3: compulabimx8mq [compulab-imx8mq], device 0: 308b0000.sai-wm8731-hifi wm8
   Subdevices: 1/1
   Subdevice #0: subdevice #0
 </pre>
-## Unmute `compulabimx8mq` card:
+## Unmute the `compulabimx8mq` card:
 <pre>
 systemctl --global stop pulseaudio
 systemctl --global stop pulseaudio.socket
@@ -32,4 +32,9 @@ amixer -c 3 cset numid=13 1
 alsactl store compulabimx8mq
 systemctl --global start pulseaudio.socket
 systemctl --global start pulseaudio
+</pre>
+## Configure the `compulabimx8mq` card as the default audio sink:
+<pre>
+pactl set-default-sink $(pactl list sinks | awk '/wm8731-hifi-0/' RS="" | awk -F":" '(/Name/)&&($0=$NF)')
+pact info
 </pre>
