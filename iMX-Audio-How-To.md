@@ -9,3 +9,25 @@ amixer -c ${card} cset numid=13 1
 card=$(aplay -L | awk '/sysdefault.*compulab/')
 speaker-test -D${card} -c 2 -t syn -l 1
 </pre>
+# CompuLab cl-som-imx8 switch audio sink
+## Available audio devices:
+<pre>
+root@cl-som-imx8:~# aplay -l
+**** List of PLAYBACK Hardware Devices ****
+card 0: imxaudiohdmi [imx-audio-hdmi], device 0: imx8 hdmi i2s-hifi-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 1: imxspdif [imx-spdif], device 0: S/PDIF PCM snd-soc-dummy-dai-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 3: compulabimx8mq [compulab-imx8mq], device 0: 308b0000.sai-wm8731-hifi wm8731-hifi-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+</pre>
+## Unmute `compulabimx8mq` card:
+<pre>
+systemctl --global stop pulseaudio
+systemctl --global stop pulseaudio.socket
+amixer -c 3 cset numid=13 1
+alsactl store compulabimx8mq
+</pre>
