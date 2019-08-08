@@ -35,3 +35,8 @@ alsactl store ${C}
 pactl set-default-sink $(pactl list sinks | awk '/wm8731-hifi/' RS="" | awk -F":" '(/Name/)&&($0=$NF)')
 pact info
 </pre>
+## Configure the `imx-audio-hdmi` card as the default audio sink:
+<pre>
+pactl set-default-sink $(pactl list sinks | awk '/imx-audio-hdmi/' RS="" | awk -F":" '(/Name/)&&($0=$NF)')
+pact info
+</pre>
