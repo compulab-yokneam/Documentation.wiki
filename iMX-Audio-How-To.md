@@ -26,9 +26,9 @@ card 3: compulabimx8mq [compulab-imx8mq], device 0: 308b0000.sai-wm8731-hifi wm8
 </pre>
 ## Unmute the `compulabimx8mq` card:
 <pre>
-eval $(aplay -l | awk '/wm8731/&&(gsub(/:/,""))&&($0="C="$2";NAME="$3)')
+eval $(aplay -l | awk '/wm8731/&&(gsub(/:/,""))&&($0="C="$2)')
 amixer -c ${C} cset numid=13 1
-alsactl store ${NAME}
+alsactl store ${C}
 </pre>
 ## Configure the `compulabimx8mq` card as the default audio sink:
 <pre>
