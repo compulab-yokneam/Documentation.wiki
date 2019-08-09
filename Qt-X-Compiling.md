@@ -31,6 +31,9 @@ The following is an example on how to setup a Yocto Project standard SDK built u
 8. return to the `Kits` section
 9. create a new kit with name `X-compile ARM 64bit` selecting the configurations we just created use `<sdk-install-path>/sysroots/aarch64-poky-linux` as sysroot path
 10. press `Apply` and exit Qt Creator
+
+## GUI Buid Method
+
 11. open a terminal application and source the cross compiling environment setup with:
 <br>`. <sdk-install-path>/environment-setup-aarch64-poky-linux`
 12. start Qt Creator from the current command line:
@@ -46,3 +49,22 @@ The following is an example on how to setup a Yocto Project standard SDK built u
 17. Build the project
 18. Run
 19. the `hello-qt` application should now start on the target embedded Linux device. Success!
+
+## Command Line Build Method
+
+20. open a terminal application and source the cross compiling environment setup with:
+<br>`. <sdk-install-path>/environment-setup-aarch64-poky-linux`
+
+21. make the Qt5 SDK examples available for the developer:
+<br>`sudo chown ${USER}:${USER} -R <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples`
+
+22. goto an opengl/hellogl2 directory:
+<br>`cd <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples/opengl/hellogl2`
+
+23. issue this sequence:
+<br>`qmake -config release`<br>`make -j 8`
+
+24. issue `file` command and make sure that the produced binary is an ARM64 executable file:
+<br>`file hellogl2 | grep -q aarch64 && echo "good" || echo "bad"`
+
+25. if it is a `good`, then copy this binary file to the `target` device and run it.
