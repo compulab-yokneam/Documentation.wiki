@@ -23,9 +23,10 @@ The following is an example on how to setup a Yocto Project standard SDK built u
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_gcc.png)
 4. use `<sdk-install-path>/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-g++` as C++ compiler path and select ABI `arm-linux-generic-elf-64bit` in the `Compilers` tab:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_g__.png)
-5. use `<sdk-install-path>/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-gdb` as debugger path in `Debuggers` tab
+5. use `<sdk-install-path>/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-gdb` as debugger path in `Debuggers` tab:
+![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_gdb.png)
 6. open the `Devices` section
-7. in the Devices tab create a new device of type `Generic Linux Device`, specify IP address and authentication details:
+7. in the `Devices` tab create a new device of type `Generic Linux Device`, specify IP address and authentication details:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_target.png)
 8. return to the `Kits` section
 9. create a new kit with name `X-compile ARM 64bit` selecting the configurations we just created use `<sdk-install-path>/sysroots/aarch64-poky-linux` as sysroot path
