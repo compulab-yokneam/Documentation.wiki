@@ -8,7 +8,7 @@ This is a brief manual that shows:
   - [install a pre-built SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#pre-built-sdk-with-qt5-support)
 * how to use the SDK with `QtCreator`:
   - [configure and use the SDK inside `QtCreator`](#qtcreator-set-up)
-  - [build a sample project using `QtCreator`](#gui-buid-method)
+  - [build a sample project using `QtCreator`](#gui-build-method)
 * how to use the SDK w/out `QtCreator`:
   - [command line method](#command-line-build-method)
 
@@ -32,11 +32,11 @@ This is a brief manual that shows:
    sudo apt-get install qtcreator
    ```
 * Yocto ARM64 SDK with Qt5 support
-   - Make sure that the SDK installed:
+   - Make sure that the SDK is `installed`:
    ```
   [[ -f /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux ]] && echo "Installed" || echo "Not Installed"
    ```
-   - Make sure that the Qt5 support is on:
+   - Make sure that the Qt5 support is `on`:
    ```
    [[ -f /opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake ]] && echo "On" || echo "Off"
    ```
@@ -67,7 +67,7 @@ qtcreator &
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_kit.png)
 * press `Apply` and exit Qt Creator
 
-## GUI Buid Method
+## GUI Build Method
 :information_source: Make sure that the [how to configure and use the SDK inside `QtCreator` :arrow_heading_up:](#qtcreator-set-up) was carried out first.
 
 * open a terminal application and source the cross compiling environment setup with:
