@@ -3,12 +3,13 @@
 It is a quite common case when developing Qt based applications for an Embedded Linux system is carried out on a host machine with a different architecture. In order to prepare the host machine for X-compiling some manual configuration steps required.
 
 This is a brief manual that shows:
-* how to include Qt5 support in Yocto ARM64 standard SDK
-<br>[See: Prepare SDK Image](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images)
-* how to use the SDK with `QtCreator`
-  - [how to configure and use the SDK inside `QtCreator`](#qtcreator-set-up)
-  - [hot to build a sample project using `QtCreator`](#gui-buid-method)
-* how to use the SDK w/out `QtCreator`
+* how to get Yocto ARM64 SDK with Qt5 support (external links):
+  - [prepare SDK image with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images)
+  - [install SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images#how-to-install)
+* how to use the SDK with `QtCreator`:
+  - [configure and use the SDK inside `QtCreator`](#qtcreator-set-up)
+  - [build a sample project using `QtCreator`](#gui-buid-method)
+* how to use the SDK w/out `QtCreator`:
   - [command line method](#command-line-build-method)
 
 # Requirements:
@@ -29,6 +30,15 @@ This is a brief manual that shows:
    - Install it this way:
    ```
    sudo apt-get install qtcreator
+   ```
+* Yocto ARM64 SDK with Qt5 support
+   - Make sure that the SDK installed:
+   ```
+  [[ -f /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux ]] && echo "Installed" || echo "Not Installed"
+   ```
+   - Make sure that the Qt5 support is on:
+   ```
+   [[ -f /opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake ]] && echo "On" || echo "Off"
    ```
 # QtCreator Set Up
 
