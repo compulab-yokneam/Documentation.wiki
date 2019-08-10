@@ -1,6 +1,6 @@
 # Intro
 
-It is a quite common case when developing a QT based application for an Embedded Linux system is carried out on an host machine with a different architecture.
+It is a quite common case when developing Qt based applications for an Embedded Linux system is carried out on a host machine with a different architecture. In order to prepare the host machine for X-compiling some manual configuration steps required.
 
 This is a brief manual that shows:
 * how to include Qt5 support in Yocto ARM64 standard SDK
@@ -15,9 +15,9 @@ This is a brief manual that shows:
 * Linux Debian/Ubuntu desktop
     - Tested desktop:
     ```
-    uname -r
+    uname -r; cat /etc/debian_version
+    # Outupt
     4.19.0-5-amd64
-    cat /etc/debian_version
     10.0
     ```
 * build-essential
