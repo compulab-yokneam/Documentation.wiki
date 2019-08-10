@@ -4,8 +4,8 @@ It is a quite common case when developing Qt based applications for an Embedded 
 
 This is a brief manual that shows:
 * how to get Yocto ARM64 SDK with Qt5 support (external links):
-  - [prepare SDK image with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images)
-  - [install SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images#how-to-install)
+  - [prepare SDK image with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images#prepare-nxp-bsp)
+  - [install a pre-built SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#pre-built-sdk-with-qt5-support)
 * how to use the SDK with `QtCreator`:
   - [configure and use the SDK inside `QtCreator`](#qtcreator-set-up)
   - [build a sample project using `QtCreator`](#gui-buid-method)
