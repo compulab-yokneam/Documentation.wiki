@@ -41,6 +41,7 @@ pactl set-default-sink $(pactl list sinks | awk '/imx-audio-hdmi/' RS="" | awk -
 pact info
 </pre>
 ## IA script for switching between available audio sinks:
+[IA Script](https://raw.githubusercontent.com/compulab-yokneam/Documentation/master/audio/sink-switch.sh)
 <pre>
 #!/bin/bash
 
