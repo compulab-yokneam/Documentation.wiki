@@ -17,9 +17,10 @@ This is a brief manual that shows:
 The following is an example on how to setup a Yocto Project standard SDK built using Sumo distribution for a Linux x86_64 host in Qt Creator 4.8.2:
           
 0. open a terminal application and source the cross compiling environment setup with:
-* `. <sdk-install-path>/environment-setup-aarch64-poky-linux`
-* `qtcreator &`
-
+```
+. <sdk-install-path>/environment-setup-aarch64-poky-linux
+qtcreator &
+```
 1. open the `Tools`, `Options...` menu and select the `Kits` section
 2. use `<sdk-install-path>/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake` as qmake location in `Qt versions` tab:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_qmake.png)
@@ -40,9 +41,13 @@ The following is an example on how to setup a Yocto Project standard SDK built u
 ## GUI Buid Method
 
 11. open a terminal application and source the cross compiling environment setup with:
-<br>`. <sdk-install-path>/environment-setup-aarch64-poky-linux`
+```
+. <sdk-install-path>/environment-setup-aarch64-poky-linux
+```
 12. start Qt Creator from the current command line:
-<br>`qtcreator`
+```
+qtcreator
+```
 13. create a new example project using the `Qt Widgets Application` template       
 14. name the project `hello-qt`
 15. select the `X-compile ARM 64bit` kit we just created and finish            
@@ -59,23 +64,24 @@ INSTALLS += target
 ## Command Line Build Method
 
 20. open a terminal application and source the cross compiling environment setup with:
-<br>`. <sdk-install-path>/environment-setup-aarch64-poky-linux`
-
+```
+. <sdk-install-path>/environment-setup-aarch64-poky-linux
+```
 21. make the Qt5 SDK examples available for the developer:
-<br>`sudo chown ${USER}:${USER} -R <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples`
-
+```
+sudo chown ${USER}:${USER} -R <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples
+```
 22. goto an opengl/hellogl2 directory:
-<br>`cd <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples/opengl/hellogl2`
-
+```
+cd <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples/opengl/hellogl2
+```
 23. issue this sequence:
-<pre>
+```
 qmake -config release
 make -j 8
-</pre>
-
+```
 24. issue `file` command and make sure that the produced binary is an ARM64 executable file:
-<pre>
+```
 file hellogl2 | grep -q aarch64 && echo "good" || echo "bad"
-</pre>
-
+```
 25. if it is a `good`, then copy this binary file to the `target` device and run it.
