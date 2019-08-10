@@ -3,16 +3,33 @@
 It is a quite common case when developing a QT based application for an Embedded Linux system is carried out on an host machine with a different architecture.
 
 This is a brief manual that shows:
-* how to use the already compiled Yocto ARM64 SDK with Qt5 support;
-* how to configure and use it inside Qt Creator.
+* how to include Qt5 support in Yocto ARM64 standard SDK
+<br>[See: Prepare SDK Image](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images)
+* how to use the already compiled Yocto ARM64 SDK with Qt5 support
+* [how to configure and use it inside Qt Creator](#qtcreator-set-up)
+  - gui method
+  - command line method
 
-# Including Qt X-compiling support in Yocto Project standard SDK
-
-[See: Prepare SDK Image](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images)
-
-# Sumo distribution for ARM 64-bit target                                         
-                                                                                
-## QtCreator Set Up
+# Requirements:
+* Linux Debian/Ubuntu desktop
+    - Tested desktop:
+    ```
+    uname -r
+    4.19.0-5-amd64
+    cat /etc/debian_version
+    10.0
+    ```
+* build-essential
+   - Install it this way:
+   ```
+   sudo apt-get install build-essential
+   ```
+* QtCreator
+   - Install it this way:
+   ```
+   sudo apt-get install qtcreator
+   ```
+# QtCreator Set Up
 
 The following is an example on how to setup a Yocto Project standard SDK built using Sumo distribution for a Linux x86_64 host in Qt Creator 4.8.2:
           
@@ -71,7 +88,7 @@ INSTALLS += target
 ```
 sudo chown ${USER}:${USER} -R <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples
 ```
-22. goto an opengl/hellogl2 directory:
+22. goto the `opengl/hellogl2` project directory:
 ```
 cd <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples/opengl/hellogl2
 ```
