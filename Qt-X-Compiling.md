@@ -14,8 +14,12 @@ This is a brief manual that shows:
                                                                                 
 ## QtCreator Set Up
 
-The following is an example on how to setup a Yocto Project standard SDK built using Sumo distribution for a Linux x86_64 host in Qt Creator 5.x:
+The following is an example on how to setup a Yocto Project standard SDK built using Sumo distribution for a Linux x86_64 host in Qt Creator 4.8.2:
           
+0. open a terminal application and source the cross compiling environment setup with:
+* `. <sdk-install-path>/environment-setup-aarch64-poky-linux`
+* `qtcreator &`
+
 1. open the `Tools`, `Options...` menu and select the `Kits` section
 2. use `<sdk-install-path>/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake` as qmake location in `Qt versions` tab:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_qmake.png)
