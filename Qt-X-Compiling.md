@@ -5,10 +5,11 @@ It is a quite common case when developing a QT based application for an Embedded
 This is a brief manual that shows:
 * how to include Qt5 support in Yocto ARM64 standard SDK
 <br>[See: Prepare SDK Image](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images)
-* how to use the already compiled Yocto ARM64 SDK with Qt5 support
-* [how to configure and use it inside Qt Creator](#qtcreator-set-up)
-  - gui method
-  - command line method
+* how to use the SDK with `QtCreator`
+  - [how to configure and use the SDK inside `QtCreator`](#qtcreator-set-up)
+  - [hot to build a sample project using `QtCreator`](#gui-buid-method)
+* how to use the SDK w/out `QtCreator`
+  - [command line method](#command-line-build-method)
 
 # Requirements:
 * Linux Debian/Ubuntu desktop
