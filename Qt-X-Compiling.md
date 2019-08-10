@@ -29,7 +29,8 @@ The following is an example on how to setup a Yocto Project standard SDK built u
 7. in the `Devices` tab create a new device of type `Generic Linux Device`, specify IP address and authentication details:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_target.png)
 8. return to the `Kits` section
-9. create a new kit with name `X-compile ARM 64bit` selecting the configurations we just created use `<sdk-install-path>/sysroots/aarch64-poky-linux` as sysroot path
+9. create a new kit with name `X-compile ARM 64bit` selecting the configurations we just created use `<sdk-install-path>/sysroots/aarch64-poky-linux` as sysroot path:
+![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_kit.png)
 10. press `Apply` and exit Qt Creator
 
 ## GUI Buid Method
@@ -42,10 +43,11 @@ The following is an example on how to setup a Yocto Project standard SDK built u
 14. name the project `hello-qt`
 15. select the `X-compile ARM 64bit` kit we just created and finish            
 16. edit the `hello-qt.pro` adding:                                                  
-<br> # install
-<br> target.path=/home/root/
-<br> INSTALLS += target
-
+<pre>
+# install
+target.path=/home/root/
+INSTALLS += target
+</pre>
 17. Build the project
 18. Run
 19. the `hello-qt` application should now start on the target embedded Linux device. Success!
@@ -62,9 +64,14 @@ The following is an example on how to setup a Yocto Project standard SDK built u
 <br>`cd <sdk-install-path>/sysroots/aarch64-poky-linux/usr/share/qt5/examples/opengl/hellogl2`
 
 23. issue this sequence:
-<br>`qmake -config release`<br>`make -j 8`
+<pre>
+qmake -config release
+make -j 8
+</pre>
 
 24. issue `file` command and make sure that the produced binary is an ARM64 executable file:
-<br>`file hellogl2 | grep -q aarch64 && echo "good" || echo "bad"`
+<pre>
+file hellogl2 | grep -q aarch64 && echo "good" || echo "bad"
+</pre>
 
 25. if it is a `good`, then copy this binary file to the `target` device and run it.
