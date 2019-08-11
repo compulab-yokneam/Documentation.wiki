@@ -3,7 +3,7 @@
 It is a quite common case when developing Qt based applications for an Embedded Linux system is carried out on a host machine with a different architecture. In order to prepare the host machine for X-compiling some manual configuration steps required.
 
 This is a brief manual that shows:
-* [how to get Yocto ARM64 SDK with Qt5 support (external links)](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images#quick-start-guide)
+* [how to get Yocto ARM64 SDK with Qt5 support (external links)](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#yocto-sdk-with-qt5-support-for-compulab-boards)
 * how to use the SDK with `QtCreator`:
   - [configure and use the SDK inside `QtCreator`](#qtcreator-set-up)
   - [build a sample project using `QtCreator`](#gui-build-method)
