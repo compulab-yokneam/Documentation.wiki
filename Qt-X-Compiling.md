@@ -12,6 +12,10 @@ This is a brief manual that shows:
 * how to use the SDK w/out `QtCreator`:
   - [command line method](#command-line-build-method)
 
+# Assumptions:
+* SDK install path is `/opt/fsl-imx-xwayland/4.14-sumo`
+* the `<sdk-install-path>` pattern value is `/opt/fsl-imx-xwayland/4.14-sumo`
+
 # Requirements:
 * Linux Debian/Ubuntu desktop
     - Tested desktop:
@@ -40,12 +44,6 @@ This is a brief manual that shows:
    ```
    [[ -f /opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake ]] && echo "On" || echo "Off"
    ```
-# Assumption
-In all followed steps:
-```
-<sdk-install-path> is /opt/fsl-imx-xwayland/4.14-sumo
-```
-
 # QtCreator Set Up
 
 The following is an example on how to setup a Yocto Project standard SDK built using Sumo distribution for a Linux x86_64 host in Qt Creator 4.8.2:
