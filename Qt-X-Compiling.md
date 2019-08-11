@@ -3,9 +3,7 @@
 It is a quite common case when developing Qt based applications for an Embedded Linux system is carried out on a host machine with a different architecture. In order to prepare the host machine for X-compiling some manual configuration steps required.
 
 This is a brief manual that shows:
-* how to get Yocto ARM64 SDK with Qt5 support (external links):
-  - [prepare SDK image with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images#prepare-nxp-bsp)
-  - [install a pre-built SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#pre-built-sdk-with-qt5-support)
+* [how to get Yocto ARM64 SDK with Qt5 support (external links)](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images)
 * how to use the SDK with `QtCreator`:
   - [configure and use the SDK inside `QtCreator`](#qtcreator-set-up)
   - [build a sample project using `QtCreator`](#gui-build-method)
@@ -17,13 +15,6 @@ This is a brief manual that shows:
 
 # Requirements
 * Linux Debian/Ubuntu desktop
-    - Tested desktop:
-    ```
-    uname -r; cat /etc/debian_version
-    # Outupt
-    4.19.0-5-amd64
-    10.0
-    ```
 * build-essential
    - Install it this way:
    ```
@@ -47,26 +38,28 @@ This is a brief manual that shows:
 
 The following is an example on how to setup a Yocto Project standard SDK built using Sumo distribution for a Linux x86_64 host in Qt Creator 4.8.2:
           
-* open a terminal application and source the cross compiling environment setup with:
-```
-. /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux
-qtcreator &
-```
+* open a terminal application and source the cross compiling environment setup with:<pre>. /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux
+qtcreator &</pre>
 
 * open the `Tools`, `Options...` menu and select the `Kits` section
-* use `/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake` as qmake location in `Qt versions` tab:
+* use:<pre>/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake</pre>
+as qmake location in `Qt versions` tab:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_qmake.png)
-* use `/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-gcc` as C compiler path and select ABI `arm-linux-generic-elf-64bit` in the `Compilers` tab:
+* use:<pre>/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-gcc</pre>
+as C compiler path and select ABI `arm-linux-generic-elf-64bit` in the `Compilers` tab:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_gcc.png)
-* use `/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-g++` as C++ compiler path and select ABI `arm-linux-generic-elf-64bit` in the `Compilers` tab:
+* use:<pre>/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-g++</pre>
+as C++ compiler path and select ABI `arm-linux-generic-elf-64bit` in the `Compilers` tab:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_g__.png)
-* use `/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-gdb` as debugger path in `Debuggers` tab:
+* use:<pre>/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-gdb</pre>
+as debugger path in `Debuggers` tab:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_gdb.png)
 * open the `Devices` section
 * in the `Devices` tab create a new device of type `Generic Linux Device`, specify IP address and authentication details:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_target.png)
 * return to the `Kits` section
-* create a new kit with name `X-compile ARM 64bit` selecting the configurations we just created use `/opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch64-poky-linux` as sysroot path:
+* create a new kit with name `X-compile ARM 64bit` selecting the configurations we just created use:<pre>/opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch64-poky-linux</pre>
+as sysroot path:
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_kit.png)
 * press `Apply` and exit Qt Creator
 
