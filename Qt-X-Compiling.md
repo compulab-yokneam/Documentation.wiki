@@ -102,7 +102,7 @@ INSTALLS += target
 ```
 * make the Qt5 SDK examples available for the developer:
 ```
-sudo chown ${USER}:${USER} -R /opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch64-poky-linux/usr/share/qt5/examples
+sudo chown ${USER}:${GROUPS} -R /opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch64-poky-linux/usr/share/qt5/examples
 ```
 * goto the `opengl/hellogl2` project directory:
 ```
