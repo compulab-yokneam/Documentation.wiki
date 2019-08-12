@@ -3,14 +3,14 @@
 Development of Qt based applications for Embedded Linux systems often needs to be done on a host machine with a different architecture. The following document outlines the configuration steps required in order to prepare the host machine for cross-compiling.
 
 Document contents:
-* [Yocto SDK Prerequisites](#Yocto-SDK-Prerequisites)
 * [Setting up Yocto SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#yocto-sdk-with-qt5-support-for-compulab-boards)
+* [Qt Development Environment Prerequisites](#Qt-Development-Environment-Prerequisites)
 * [Using Yocto SDK without QtCreator](#Using-Yocto-SDK-without-QtCreator)
 * Using Yocto SDK with QtCreator:
   - [Configuring QtCreator for use with Yocto SDK](#Configuring-QtCreator-for-use-with-Yocto-SDK)
   - [Building a project using QtCreator](#building-a-project-using-qtcreator)
 
-# Yocto SDK Prerequisites
+# Qt Development Environment Prerequisites
 ## Assumptions
 * SDK install path is `/opt/fsl-imx-xwayland/4.14-sumo`
 ## Requirements
