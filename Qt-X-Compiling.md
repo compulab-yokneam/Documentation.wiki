@@ -1,6 +1,6 @@
 # Intro
 
-It is a quite common case when developing Qt based applications for an Embedded Linux system is carried out on a host machine with a different architecture. In order to prepare the host machine for X-compiling some manual configuration steps required.
+Development of Qt based applications for Embedded Linux systems often needs to be done on a host machine with a different architecture. The following document outlines the configuration steps required in order to prepare the host machine for X-compiling.
 
 This is a brief manual that shows:
 * [how to setup Yocto SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#yocto-sdk-with-qt5-support-for-compulab-boards)
