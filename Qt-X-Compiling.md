@@ -4,16 +4,15 @@ It is a quite common case when developing Qt based applications for an Embedded 
 
 This is a brief manual that shows:
 * [how to setup Yocto SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#yocto-sdk-with-qt5-support-for-compulab-boards)
-* how to use the SDK with QtCreator:
-  - [configure QtCreator for use with SDK](#qtcreator-set-up)
+* [using the SDK without QtCreator](#using-the-SDK-without-QtCreator)
+* using the SDK with QtCreator:
+  - [configure QtCreator for use with SDK](#configure-QtCreator-for-use-with-SDK)
   - [building a project using QtCreator](#building-a-project-using-qtcreator)
-* how to use the SDK without QtCreator:
-  - [command line method](#command-line-build-method)
 
-# Assumptions
+# Prerequisites
+## Assumptions
 * SDK install path is `/opt/fsl-imx-xwayland/4.14-sumo`
-
-# Requirements
+## Requirements
 * Linux Debian/Ubuntu desktop
 * Install **build-essential**:
    <pre>sudo apt-get install build-essential</pre>
@@ -24,7 +23,25 @@ This is a brief manual that shows:
    <pre>[[ -f /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux ]] && echo "Installed" || echo "Not Installed"</pre>
    - Make sure that the Qt5 support is enabled:
    <pre>[[ -f /opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake ]] && echo "enabled" || echo "off"</pre>
-# QtCreator Setup
+
+# Using the SDK without QtCreator
+
+* open a terminal window and source the cross compiling environment setup:
+<pre>. /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux</pre>
+* make the Qt5 SDK examples available for the developer:
+<pre>sudo chown ${USER}:${GROUPS} -R /opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch64-poky-linux/usr/share/qt5/examples</pre>
+* go to `opengl/hellogl2` project directory:
+<pre>cd /opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch64-poky-linux/usr/share/qt5/examples/opengl/hellogl2</pre>
+* issue the following sequence:
+<pre>qmake -config release
+make -j 8</pre>
+
+* issue `file` command and make sure that the produced binary is a valid ARM64 executable:
+<pre>file hellogl2 | grep -q aarch64 && echo "good" || echo "bad"</pre>
+* if the file is `good`, copy this binary file to the `target` device and run it.
+* if the file is `bad`, re-issue the [entire procedure](#using-the-SDK-without-QtCreator).
+
+# Configure QtCreator for use with SDK
 
 The following example shows how to setup QtCreator with Yocto Project SDK built using Sumo distribution for a Linux x86_64 host:
           
@@ -67,20 +84,3 @@ target.path=/home/root/
 INSTALLS += target
 </pre>
 * build the project
-
-## Command Line Build Method
-
-* open a terminal application and source the cross compiling environment setup with:
-<pre>. /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux</pre>
-* make the Qt5 SDK examples available for the developer:
-<pre>sudo chown ${USER}:${GROUPS} -R /opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch64-poky-linux/usr/share/qt5/examples</pre>
-* goto the `opengl/hellogl2` project directory:
-<pre>cd /opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch64-poky-linux/usr/share/qt5/examples/opengl/hellogl2</pre>
-* issue this sequence:
-<pre>qmake -config release
-make -j 8</pre>
-
-* issue `file` command and make sure that the produced binary is an ARM64 executable file:
-<pre>file hellogl2 | grep -q aarch64 && echo "good" || echo "bad"</pre>
-* if it is a `good`, then copy this binary file to the `target` device and run it.
-* if it is a `bad`, then re-issue the entire procedure [command line method](#command-line-build-method).
