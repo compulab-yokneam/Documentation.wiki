@@ -2,14 +2,15 @@
 
 Development of Qt based applications for Embedded Linux systems often needs to be done on a host machine with a different architecture. The following document outlines the configuration steps required in order to prepare the host machine for X-compiling.
 
-This is a brief manual that shows:
-* [how to setup Yocto SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#yocto-sdk-with-qt5-support-for-compulab-boards)
-* [using the SDK without QtCreator](#using-the-SDK-without-QtCreator)
-* using the SDK with QtCreator:
-  - [configure QtCreator for use with SDK](#configure-QtCreator-for-use-with-SDK)
-  - [building a project using QtCreator](#building-a-project-using-qtcreator)
+Document contents:
+* [Yocto SDK Prerequisites](#Yocto-SDK-Prerequisites)
+* [Setting up Yocto SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#yocto-sdk-with-qt5-support-for-compulab-boards)
+* [Using Yocto SDK without QtCreator](#Using-Yocto-SDK-without-QtCreator)
+* Using Yocto SDK with QtCreator:
+  - [Configuring QtCreator for use with Yocto SDK](#Configuring-QtCreator-for-use-with-Yocto-SDK)
+  - [Building a project using QtCreator](#building-a-project-using-qtcreator)
 
-# Prerequisites
+# Yocto SDK Prerequisites
 ## Assumptions
 * SDK install path is `/opt/fsl-imx-xwayland/4.14-sumo`
 ## Requirements
@@ -24,7 +25,7 @@ This is a brief manual that shows:
    - Make sure that the Qt5 support is enabled:
    <pre>[[ -f /opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake ]] && echo "enabled" || echo "off"</pre>
 
-# Using the SDK without QtCreator
+# Using Yocto SDK without QtCreator
 
 * open a terminal window and source the cross compiling environment setup:
 <pre>. /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux</pre>
@@ -41,7 +42,7 @@ make -j 8</pre>
 * if the file is `good`, copy this binary file to the `target` device and run it.
 * if the file is `bad`, re-issue the [entire procedure](#using-the-SDK-without-QtCreator).
 
-# Configure QtCreator for use with SDK
+# Configuring QtCreator for use with Yocto SDK
 
 The following example shows how to setup QtCreator with Yocto Project SDK built using Sumo distribution for a Linux x86_64 host:
           
