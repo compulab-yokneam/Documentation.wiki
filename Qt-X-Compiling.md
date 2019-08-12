@@ -4,10 +4,10 @@ It is a quite common case when developing Qt based applications for an Embedded 
 
 This is a brief manual that shows:
 * [how to setup Yocto SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#yocto-sdk-with-qt5-support-for-compulab-boards)
-* how to use the SDK with `QtCreator`:
-  - [configure and use the SDK inside `QtCreator`](#qtcreator-set-up)
-  - [build a sample project using `QtCreator`](#gui-build-method)
-* how to use the SDK w/out `QtCreator`:
+* how to use the SDK with QtCreator:
+  - [configure and use the SDK inside QtCreator](#qtcreator-set-up)
+  - [build a sample project using QtCreator](#gui-build-method)
+* how to use the SDK w/out QtCreator:
   - [command line method](#command-line-build-method)
 
 # Assumptions
