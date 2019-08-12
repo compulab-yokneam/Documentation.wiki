@@ -1,6 +1,6 @@
 # Intro
 
-Development of Qt based applications for Embedded Linux systems often needs to be done on a host machine with a different architecture. The following document outlines the configuration steps required in order to prepare the host machine for X-compiling.
+Development of Qt based applications for Embedded Linux systems often needs to be done on a host machine with a different architecture. The following document outlines the configuration steps required in order to prepare the host machine for cross-compiling.
 
 Document contents:
 * [Yocto SDK Prerequisites](#Yocto-SDK-Prerequisites)
