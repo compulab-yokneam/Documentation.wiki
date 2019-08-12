@@ -6,7 +6,7 @@ This is a brief manual that shows:
 * [how to setup Yocto SDK with Qt5 support](https://github.com/compulab-yokneam/meta-compulab/blob/devel/recipes-bsp/images/README.adoc#yocto-sdk-with-qt5-support-for-compulab-boards)
 * how to use the SDK with QtCreator:
   - [configure QtCreator for use with SDK](#qtcreator-set-up)
-  - [build a sample project using QtCreator](#gui-build-method)
+  - [building a project using QtCreator](#building-a-project-using-qtcreator)
 * how to use the SDK without QtCreator:
   - [command line method](#command-line-build-method)
 
@@ -29,7 +29,7 @@ This is a brief manual that shows:
 The following example shows how to setup QtCreator with Yocto Project SDK built using Sumo distribution for a Linux x86_64 host:
           
 * open a terminal application and source the cross compiling environment setup with:<pre>. /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux</pre>
-* in the same terminal window start QtCreator:<pre>qtcreator &</pre>
+* in the same terminal window start QtCreator:<pre>qtcreator</pre>
 
 * open the `Tools`, `Options...` menu and select the `Kits` section
 * use the following line as qmake location in `Qt versions` tab:<pre>/opt/fsl-imx-xwayland/4.14-sumo/sysroots/x86_64-pokysdk-linux/usr/bin/qt5/qmake</pre>
@@ -50,12 +50,12 @@ The following example shows how to setup QtCreator with Yocto Project SDK built 
 ![](https://github.com/compulab-yokneam/Documentation/blob/master/qtcreator/qtc_kit.png)
 * click `Apply` and exit Qt Creator
 
-## GUI Build Method
+## Building a project using QtCreator
 :information_source: Make sure that the [how to configure and use the SDK inside `QtCreator`](#qtcreator-set-up)  :arrow_heading_up: was carried out first.
 
-* open a terminal application and source the cross compiling environment setup with:
+* open a terminal window and source the cross compiling environment setup:
 <pre>. /opt/fsl-imx-xwayland/4.14-sumo/environment-setup-aarch64-poky-linux</pre>
-* start `QtCreator` from the current command line:
+* start `QtCreator` in the same terminal window:
 <pre>qtcreator</pre>
 * create a new example project using the `Qt Widgets Application` template       
 * name the project `hello-qt`
@@ -66,9 +66,7 @@ The following example shows how to setup QtCreator with Yocto Project SDK built 
 target.path=/home/root/
 INSTALLS += target
 </pre>
-* Build the project
-* Run
-* the `hello-qt` application should now start on the target embedded Linux device. Success!
+* build the project
 
 ## Command Line Build Method
 
