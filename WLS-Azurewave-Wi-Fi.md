@@ -1,4 +1,4 @@
-# WILD
+# WLS Azurewave Wi-Fi
 
 ## Responder
 
