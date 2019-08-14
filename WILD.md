@@ -12,7 +12,7 @@
 
 :warning: The initiator looks for an Access Point with **WLS_UAP_COMPULAB** SSID
 
-* Start<blockquote><pre>
+* Start command line application <blockquote><pre>
 wls_start_initiator.sh
 ...
 MWU APPLICATION VERSION [3.33]
@@ -20,4 +20,7 @@ Please make sure the station is connected to AP before FTM procedure
 Press 'q' to exit application
 FTM Update Interval = 2 secs</pre></blockquote>
 
-* For stop follow the screen instructions
+* Start GUI application
+* * Start command line application
+* * Login to XFCE as **_compulab/compulab_**
+* * Start the GUI application using the **Distance Measurement** desktop icon 
