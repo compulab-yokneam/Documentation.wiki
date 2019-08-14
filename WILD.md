@@ -8,6 +8,9 @@
 `systemctl stop wls_responder`
 
 ## Initiator
+
+:warning:
+
 * Start
 `wls_start_initiator.sh &`
 
