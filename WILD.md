@@ -21,6 +21,6 @@ Press 'q' to exit application
 FTM Update Interval = 2 secs</pre></blockquote>
 
 * Start GUI application
-* * Start command line application
-* * Login to XFCE as **_compulab/compulab_**
-* * Start the GUI application using the **Distance Measurement** desktop icon 
+  * Start command line application
+  * Login to XFCE as **_compulab/compulab_**
+  * Start the GUI application using the **Distance Measurement** desktop icon 
