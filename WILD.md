@@ -4,18 +4,14 @@
 
 :warning: The predefined Access Point SSID is **WLS_UAP_COMPULAB**
 
-* Start
-`systemctl start wls_responder`
+* Start <blockquote><pre>systemctl start wls_responder</pre></blockquote>
 
-* Stop
-`systemctl stop wls_responder`
+* Stop <blockquote><pre>systemctl stop wls_responder</pre></blockquote>
 
 ## Initiator
 
 :warning: The initiator looks for an Access Point with **WLS_UAP_COMPULAB** SSID
 
-* Start
-`wls_start_initiator.sh &`
+* Start <blockquote><pre>wls_start_initiator.sh</pre></blockquote>
 
-* Stop
-`pkill -9 wls_start_initiator`
+* Stop <blockquote><pre>pkill -9 wls_start_initiator</pre></blockquote>
