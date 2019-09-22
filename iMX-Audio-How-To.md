@@ -1,13 +1,13 @@
 # CompuLab iMX Audio Test
 * wm8731 'Output Mixer HiFi Playback Switch' on
 <pre>
-card=$(aplay -l | awk '(/compulab/)&&(gsub(/:/,""))&&($0=$2)')
+card=$(aplay -l | awk '(/compulab/)&&($0=$2)&&(gsub(/:/,""))')
 amixer -c ${card} cset numid=13 1
 </pre>
 * Left/Right Channel test
 <pre>
 card=$(aplay -L | awk '/sysdefault.*compulab/')
-speaker-test -D${card} -c 2 -t syn -l 1
+speaker-test -D ${card} -c 2 -t syn -l 1
 </pre>
 # CompuLab cl-som-imx8 switch audio sink
 ## Available audio devices:
@@ -26,9 +26,9 @@ card 3: compulabimx8mq [compulab-imx8mq], device 0: 308b0000.sai-wm8731-hifi wm8
 </pre>
 ## Unmute the `compulabimx8mq` card:
 <pre>
-eval $(aplay -l | awk '/wm8731/&&(gsub(/:/,""))&&($0="C="$2)')
-amixer -c ${C} cset numid=13 1
-alsactl store ${C}
+card=$(aplay -l | awk '/wm8731-hifi/&&($0=$2)&&(gsub(/:/,""))')
+amixer -c ${card} cset numid=13 1
+alsactl store ${card}
 </pre>
 ## Configure the `compulabimx8mq` card as the default audio sink:
 <pre>
