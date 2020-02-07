@@ -7,7 +7,7 @@
 ## `imx7` console rotation
 * kernel Config
 <pre>
-CONFIG_FRAMEBUFFER_CONSOLE_ROTATION=y 
+CONFIG_FRAMEBUFFER_CONSOLE_ROTATION=y
 </pre>
 * kernel boot parameter must have this: 
 <pre>
