@@ -5,7 +5,7 @@
 4. [Boot Parameters](#Boot-parameters-for-supported-display-modes)
 
 ## `imx7` console rotation
-* kernel Config
+* kernel config
 <pre>
 CONFIG_FRAMEBUFFER_CONSOLE_ROTATION=y
 </pre>
@@ -13,6 +13,9 @@ CONFIG_FRAMEBUFFER_CONSOLE_ROTATION=y
 <pre>
 fbcon=rotate:1
 </pre>
+For more details about the fbcon parameters refer to:
+[https://www.kernel.org/doc/Documentation/fb/fbcon.txt](https://www.kernel.org/doc/Documentation/fb/fbcon.txt)
+
 * xorg.conf
 <pre>
 Section "Device"
