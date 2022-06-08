@@ -3,7 +3,7 @@
 <pre>
 PACKAGE_CLASSES = "package_rpm package_deb"
 EXTRA_IMAGE_FEATURES += " package-management "
-PACKAGE_FEED_URIS = "http://10.50.11.180:5678"
+PACKAGE_FEED_URIS = "http://<build-host-ip>:5678"
 </pre>
 ## bitbake command to issue
 <pre>
