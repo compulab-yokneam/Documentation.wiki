@@ -12,7 +12,7 @@ bitbake package-index
 ## Start http server
 <pre>
 cd tmp/deploy/deb
-python -m SimpleHTTPServer 5678
+python -m http.server 5678
 </pre>
 ## Create yocto.list
 <pre>
